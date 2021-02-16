@@ -1,5 +1,6 @@
 # Nuestro equipo esta formado por:
-* Stefania Garcia
+* Stefania García
+
 * Diana Chaparro
 * Julian Tarazona
 * Edwin Vesga
