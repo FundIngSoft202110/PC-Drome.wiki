@@ -1,2 +1,0 @@
-## ¿Quién soy?
-## Imagen
