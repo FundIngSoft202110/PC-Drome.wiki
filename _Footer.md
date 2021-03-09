@@ -1,0 +1,1 @@
+Estudiante de séptimo de ingeniería de sistemas, con experiencia laboral en pruebas con Postman, SoapUI y Jmeter, y en desarrollo con java, html, css y javascript
