@@ -1,3 +1,4 @@
 # Bryan Felipe Santillan Gomez
-## ¿Quién soy?
-## Imagen
+## Soy Bryan Santillan tengo 19 años, Actualmente estoy en séptimo semestre de ingeniería de sistemas en la Pontificia Universidad Javeriana. Nací en Bogota un 14 de julio del año 2001, actualmente vivo con mi padre. Soy una persona que le gusta ser animado, buscar las risas y divertirse .
+Me gusta conducir  a las afueras de bogota y soy amante de los coches y motos.
+![](https://scontent.fbog6-1.fna.fbcdn.net/v/t1.0-9/39572589_1362062993925218_2935881103417802752_n.jpg?_nc_cat=107&ccb=1-3&_nc_sid=174925&_nc_ohc=Yl8YlE1g4qEAX83vgfa&_nc_oc=AQkDO3HCPLhrOYVTJAKKEBVasNgzqyEnz8Whs0WtoNxNpOJox_I-gf4yWi9fDxd3WXE&_nc_ht=scontent.fbog6-1.fna&oh=1d7357ddac9e7a184591f3884bb858fd&oe=606B97B2)
