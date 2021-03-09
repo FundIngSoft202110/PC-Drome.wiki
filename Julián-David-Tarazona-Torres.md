@@ -4,3 +4,4 @@ Soy Julián David Tarazona Torres, tengo 21 años y actualmente resido en la ciu
 
 ## Imagen
 
+![](https://github.com/FundIngSoft202110/PC-Drome/blob/main/Integrantes/Julian.jpeg)
