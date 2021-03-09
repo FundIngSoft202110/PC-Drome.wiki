@@ -3,4 +3,4 @@
 Estudiante de séptimo de ingeniería de sistemas, tiene experiencia laboral en pruebas con Postman, SoapUI y Jmeter, y en desarrollo con java, html, css y javascript
 
 ## Imagen
-![](Integrantes/Diana.jpeg)
+![](https://github.com/FundIngSoft202110/PC-Drome/blob/main/Integrantes/Diana.jpeg?raw=true)
